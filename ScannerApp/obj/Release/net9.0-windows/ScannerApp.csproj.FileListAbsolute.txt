@@ -1,0 +1,17 @@
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\bin\Release\net9.0-windows\ScannerApp.exe
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\bin\Release\net9.0-windows\ScannerApp.deps.json
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\bin\Release\net9.0-windows\ScannerApp.runtimeconfig.json
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\bin\Release\net9.0-windows\ScannerApp.dll
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\bin\Release\net9.0-windows\ScannerApp.pdb
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\bin\Release\net9.0-windows\WiaDotNet.dll
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.csproj.AssemblyReference.cache
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.AssemblyInfoInputs.cache
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.AssemblyInfo.cs
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.csproj.CoreCompileInputs.cache
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.csproj.Up2Date
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.dll
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\refint\ScannerApp.dll
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.pdb
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ScannerApp.genruntimeconfig.cache
+C:\Users\lab\RiderProjects\ScannerApp\ScannerApp\obj\Release\net9.0-windows\ref\ScannerApp.dll
